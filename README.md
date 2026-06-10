@@ -1,197 +1,118 @@
-# Hi there 👋 I'm Hary Fenitra
+# Hi there 👋 I'm Fenitra
 
-## Cloud • DevOps • DevSecOps Engineer
+### Cloud • DevOps • DevSecOps Engineer
 
 Building scalable applications, cloud infrastructures, and secure delivery pipelines.
 
-📍 Antananarivo, Madagascar
+📍 Open to CDI · Freelance · Relocation
 
 ---
 
 ## 🚀 About Me
 
-Cloud, DevOps & DevSecOps Engineer with 6 years of experience in software engineering and cloud technologies.
-
-Currently working at the Ministry of Economy and Finance of Madagascar, contributing to the modernization of critical government information systems through cloud-native architectures, automation, containerization, observability, and secure software delivery practices.
-
-My background combines software engineering, cloud computing, Infrastructure as Code, DevOps automation, Kubernetes orchestration, and cybersecurity.
+Cloud, DevOps & DevSecOps Engineer with 6 years of experience in software engineering and cloud technologies. Skilled in AWS, Terraform, Docker, Kubernetes, CI/CD automation, monitoring, and secure software delivery practices. Experienced in designing, developing, and deploying scalable applications while leveraging Infrastructure as Code, cloud-native technologies, and DevSecOps principles.
 
 ---
 
 ## ☁️ Cloud & DevOps Stack
 
-### Cloud Platforms
+**Cloud:** AWS • Azure • GCP
 
-- AWS
-- Microsoft Azure
-- Google Cloud Platform (GCP)
+**Infrastructure as Code:** Terraform • Ansible
 
-### Infrastructure as Code
+**Containers & Orchestration:** Docker • Kubernetes • OpenShift
 
-- Terraform
-- Ansible
+**CI/CD:** Jenkins • GitHub Actions • GitLab CI/CD
 
-### Containers & Orchestration
+**Monitoring & Observability:** Prometheus • Grafana • Loki
 
-- Docker
-- Kubernetes
-- OpenShift
-
-### CI/CD
-
-- Jenkins
-- GitHub Actions
-- GitLab CI/CD
-
-### Monitoring & Observability
-
-- Prometheus
-- Grafana
-- Loki
-
-### Operating Systems
-
-- Linux
-- Red Hat
-- Debian
-- Vagrant
+**Systems:** Linux • Red Hat • Debian • Vagrant
 
 ---
 
 ## 💻 Development Stack
 
-### Backend
+**Backend:** Golang • Java • Python • PHP
 
-- Golang
-- Java
-- Python
-- PHP
+**Frontend:** Next.js • TypeScript • JavaScript • Tailwind CSS
 
-### Frontend
+**APIs:** REST • GraphQL
 
-- Next.js
-- TypeScript
-- JavaScript
-- Tailwind CSS
-
-### APIs
-
-- REST API
-- GraphQL
-
-### Databases
-
-- PostgreSQL
-- Oracle
-- MySQL
-- MariaDB
+**Databases:** PostgreSQL • Oracle • MySQL • MariaDB
 
 ---
 
 ## 🔐 DevSecOps & Security
 
-### DevSecOps
+**DevSecOps:** Secure SDLC • Secure CI/CD • SAST • DAST • Container Security • Dependency Security • IaC Security
 
-- Secure SDLC
-- Secure CI/CD Pipelines
-- SAST
-- DAST
-- Container Security
-- Dependency Security
-- Infrastructure as Code Security
-
-### Security Assessment
-
-- Burp Suite
-- OWASP ZAP
-- Nmap
-- Nikto
-- Maltego
-- Recon-ng
-- Metasploit
-- Kali Linux
+**Security Assessment:** Burp Suite • OWASP ZAP • Nmap • Nikto • Maltego • Recon-ng • Metasploit • Kali Linux
 
 ---
 
 ## 🎓 Education
 
-### Master's Degree (2025)
-
-Advanced Systems Engineering  
-Cognitive Science Engineering  
-Artificial Intelligence
-
+**Master's Degree (2025)**
+Advanced Systems Engineering • Cognitive Science Engineering • Artificial Intelligence
 École Supérieure Polytechnique d'Antananarivo (ESPA)
 
-### Master's Degrees (2020)
+**Master's Degrees (2020)**
 
-- Law, Economics and Management — IAE Poitiers (France)
-- Accounting, Finance and Business Administration — INSCAE (Madagascar)
+* Law, Economics and Management — IAE Poitiers (France)
+* Accounting, Finance and Business Administration — INSCAE (Madagascar)
 
 ---
 
 ## 🌍 Languages
 
-- 🇫🇷 French — DELF B2 / DALF C1
-- 🇬🇧 English — EF SET B2
+🇫🇷 French — DELF B2 / DALF C1
+🇬🇧 English — EF SET B2
 
 ---
 
 ## 🔥 Featured Projects
 
-### ☁️ GitOps CI/CD Pipeline for AWS EKS
+### GitOps CI/CD Pipeline for AWS EKS
 
 **Terraform • GitHub Actions • Kubernetes • Helm • SonarCloud**
 
-Designed and implemented a complete GitOps pipeline automating infrastructure provisioning, application delivery, code quality analysis, containerization, and deployment on AWS EKS.
+Automated infrastructure provisioning, application delivery, code quality analysis, containerization, and deployment on AWS EKS.
 
----
-
-### 🚀 End-to-End Monitoring & Observability Platform
+### End-to-End Monitoring & Observability Platform
 
 **Prometheus • Grafana • Loki • AWS EC2**
 
-Designed a distributed observability platform providing centralized monitoring, log aggregation, infrastructure visibility, and operational dashboards for cloud applications.
+Centralized monitoring, log aggregation, infrastructure visibility, and operational dashboards.
 
----
-
-### 🏗 AWS Multi-Tier Infrastructure as Code
+### AWS Multi-Tier Infrastructure as Code
 
 **Terraform • AWS VPC • NAT Gateway • Bastion Host**
 
-Designed and automated a highly segmented AWS infrastructure using Infrastructure as Code principles, including network isolation, private/public subnets, security controls, and multi-tier architecture.
+Highly segmented AWS infrastructure with secure networking and Infrastructure as Code automation.
 
----
-
-### 🐳 Airline Reservation Management Platform
+### Airline Reservation Management Platform
 
 **Golang • Docker • Kubernetes • Helm • GitHub Actions**
 
-Designed, developed, containerized, and deployed a cloud-native airline reservation application following Clean Architecture principles and Kubernetes best practices.
+Cloud-native airline reservation system built with Clean Architecture and Kubernetes.
 
----
-
-### 🔐 DevSecOps CI/CD Pipeline
+### DevSecOps CI/CD Pipeline
 
 **Jenkins • SonarQube • Docker • Amazon ECS**
 
-Implemented a secure software delivery pipeline integrating automated testing, quality gates, code analysis, container security, image publishing, and deployment automation.
+Secure software delivery pipeline integrating quality gates, containerization, and deployment automation.
 
 ---
 
 ## 🌐 Connect With Me
 
-💼 LinkedIn  
-www.linkedin.com/in/fenitra-rakotonanahary-3842a8164
+💼 LinkedIn: [www.linkedin.com/in/fenitra-rakotonanahary-3842a8164](http://www.linkedin.com/in/fenitra-rakotonanahary-3842a8164)
 
-🌍 Portfolio  
-https://portfolio-fenitra-hary.vercel.app
+🌍 Portfolio: https://portfolio-fenitra-hary.vercel.app
 
-🔐 TryHackMe  
-https://tryhackme.com/p/Fenitra07
+🔐 TryHackMe: https://tryhackme.com/p/Fenitra07
 
-📧 Email  
-fenitrar07@gmail.com
+📧 Email: [fenitrar07@gmail.com](mailto:fenitrar07@gmail.com)
 
 ---
 
